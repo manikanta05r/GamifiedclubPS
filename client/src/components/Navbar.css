@@ -1,0 +1,46 @@
+.navbar {
+  display: flex;
+  justify-content: flex-start; /* 🔥 move everything to left */
+  align-items: center;
+  padding: 12px 40px;
+  background-color: #0b3c5d;
+  gap: 40px; /* space between logo and links */
+}
+
+/* Logo */
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Right side links */
+.nav-right {
+  display: flex;
+  gap: 25px; /* 🔥 spacing between items */
+  align-items: center;
+}
+
+/* Links */
+.nav-right a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-right a:hover {
+  color: #00d4ff;
+}
+
+/* Login button */
+.login-btn {
+  background-color: #00a8a8;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+.login-btn:hover {
+  background-color: #008c8c;
+}
